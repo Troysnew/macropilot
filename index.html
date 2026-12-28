@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>MacroPilot</title>
+    <meta name="theme-color" content="#fdfbf8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="MacroPilot" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <style>
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        background: #fdfbf8;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        height: 100dvh;
+        flex: 1;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #101311;
+        }
+      }
+      :focus-visible {
+        outline: 2px solid #2c7ced;
+        outline-offset: 2px;
+      }
+      input:focus-visible {
+        outline: 0;
+      }
+    </style>
+  <link rel="icon" href="/favicon.ico"/></head>
+  <body>
+    <noscript>MacroPilot needs JavaScript to run.</noscript>
+    <div id="root"></div>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-df06123c67e35c50c54b1912529c4b03.js" defer></script><script src="/_expo/static/js/web/entry-54a4c0e49d543ee0a7d5608e4d3472f1.js" defer></script>
+</body>
+</html>
